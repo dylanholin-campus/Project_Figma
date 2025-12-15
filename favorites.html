@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MangaMood — Favoris</title>
+  <meta name="description" content="Ta bibliothèque de mangas sauvegardés et à lire plus tard." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#0b1020" />
+</head>
+
+<body>
+  <header role="banner" class="site-header">
+    <nav class="top-nav" aria-label="Navigation principale">
+      <a class="brand" href="index.html" aria-label="MangaMood Accueil">
+        <span class="brand-mark">⌾</span>
+        <span class="brand-name">MangaMood</span>
+      </a>
+
+      <form class="search" role="search" aria-label="Recherche" action="results.html" method="get">
+        <label for="search-input" class="sr-only">Rechercher un manga</label>
+        <input id="search-input" name="q" type="search" placeholder="Rechercher un titre, un tag..." />
+        <button type="submit" aria-label="Rechercher">
+          <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/search.svg" width="20" height="20" alt="" aria-hidden="true" />
+        </button>
+      </form>
+
+      <ul class="nav-links">
+        <li><a href="explorer.html">Explorer</a></li>
+        <li><a href="favorites.html" aria-current="page">Favoris</a></li>
+        <li><a href="account.html">Compte</a></li>
+      </ul>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Basculer mode sombre">
+        <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/sun.svg" width="20" height="20" alt="" aria-hidden="true" />
+      </button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <section class="page favorites" aria-labelledby="fav-title">
+      <h2 id="fav-title">Ta bibliothèque</h2>
+
+      <nav class="tabs" aria-label="Sections de bibliothèque">
+        <button class="tab is-active" type="button">Sauvegardés</button>
+        <button class="tab" type="button">À lire plus tard</button>
+        <button class="tab" type="button">Déjà lus</button>
+      </nav>
+
+      <ul class="card-grid">
+        <li class="manga-card">
+          <img src="https://placehold.co/600x400/151A33/FFFFFF?text=Manga" alt="Visuel manga favori" />
+          <div class="card-body">
+            <h3>Rivage de Papier</h3>
+            <p class="meta">N. Hara | 2018 · Terminé · 2 tomes</p>
+            <div class="actions">
+              <button class="btn btn-ghost" type="button">Retirer</button>
+              <button class="btn btn-ghost" type="button">Marquer lu</button>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="state state-empty" hidden>Ta liste est vide — on va te trouver un mood.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-top">
+      <nav aria-label="Liens de bas de page">
+        <a href="index.html">À propos</a>
+        <a href="index.html">FAQ</a>
+        <a href="index.html">Confidentialité</a>
+        <a href="index.html">Contact</a>
+      </nav>
+      <div class="socials" aria-label="Réseaux sociaux">
+        <a href="#" aria-label="GitHub">
+          <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/brand-github.svg" width="20" height="20" alt="" aria-hidden="true" />
+        </a>
+        <a href="#" aria-label="X">
+          <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/brand-x.svg" width="20" height="20" alt="" aria-hidden="true" />
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2025</span> MangaMood. Données et visuels fictifs, aucun contenu sous copyright.</p>
+    </div>
+  </footer>
+</body>
+</html>

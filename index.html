@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MangaMood — Accueil</title>
+  <meta name="description" content="Découvre des mangas selon ton humeur grâce à un quiz simple et des recommandations personnalisées." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#0b1020" />
+</head>
+<body>
+  <header role="banner" class="site-header">
+    <nav class="top-nav" aria-label="Navigation principale">
+      <a class="brand" href="index.html" aria-label="MangaMood Accueil">
+        <span class="brand-mark">⌾</span>
+        <span class="brand-name">MangaMood</span>
+      </a>
+
+      <form class="search" role="search" aria-label="Recherche" action="results.html" method="get">
+        <label for="search-input" class="sr-only">Rechercher un manga</label>
+        <input id="search-input" name="q" type="search" placeholder="Rechercher un titre, un tag..." />
+        <button type="submit" aria-label="Rechercher">
+          <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/search.svg" width="20" height="20" alt="" aria-hidden="true" />
+        </button>
+      </form>
+
+      <ul class="nav-links">
+        <li><a href="explorer.html">Explorer</a></li>
+        <li><a href="favorites.html">Favoris</a></li>
+        <li><a href="account.html">Compte</a></li>
+      </ul>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Basculer mode sombre">
+        <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/sun.svg" width="20" height="20" alt="" aria-hidden="true" />
+      </button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <section class="page landing" aria-labelledby="landing-title">
+      <div class="hero">
+        <div>
+          <h1 id="landing-title">Trouve un manga qui colle à ton humeur</h1>
+          <p class="subtitle">Dis-nous comment tu te sens, on te propose la lecture parfaite.</p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="quiz.html" aria-label="Démarrer le quiz humeur">Décrire mon humeur</a>
+            <a class="btn btn-secondary" href="explorer.html" aria-label="Explorer les moods">Explorer par moods</a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <img src="https://placehold.co/960x480/0F1226/97A0FF?text=MangaMood+Hero" alt="Illustration abstraite MangaMood" />
+        </figure>
+      </div>
+
+      <div class="how-it-works" aria-labelledby="how-title">
+        <h2 id="how-title">Comment ça marche</h2>
+        <ol class="steps">
+          <li>
+            <strong>Décris ton humeur</strong>
+            <p>Choisis une émotion, une intensité et ton niveau d’énergie.</p>
+          </li>
+          <li>
+            <strong>Affinons ta recherche</strong>
+            <p>Genres, thèmes, longueur, contenus sensibles.</p>
+          </li>
+          <li>
+            <strong>Découvre tes recommandations</strong>
+            <p>Des suggestions pertinentes, avec une brève explication.</p>
+          </li>
+        </ol>
+      </div>
+
+      <div class="popular-moods" aria-labelledby="moods-title">
+        <h2 id="moods-title">Moods populaires</h2>
+        <div class="chips">
+          <a class="chip" href="explorer.html">Joyeux</a>
+          <a class="chip" href="explorer.html">Nostalgique</a>
+          <a class="chip" href="explorer.html">Déprimé</a>
+          <a class="chip" href="explorer.html">Motivé</a>
+          <a class="chip" href="explorer.html">Stressé</a>
+          <a class="chip" href="explorer.html">Chill</a>
+        </div>
+      </div>
+
+      <div class="daily-picks" aria-labelledby="daily-title">
+        <h2 id="daily-title">Sélection du jour</h2>
+        <ul class="card-grid">
+          <li class="manga-card">
+            <img src="https://placehold.co/600x400/151A33/FFFFFF?text=Visuel" alt="Visuel manga" />
+            <div class="card-body">
+              <h3>Échos de Néon</h3>
+              <p class="meta">A. Kuro | 2021 · Terminé · 6 tomes</p>
+              <p class="why">Un récit contemplatif et lumineux pour prolonger un mood chill.</p>
+              <div class="tags">
+                <span class="tag">slice of life</span>
+                <span class="tag">introspectif</span>
+                <span class="tag">feel-good</span>
+              </div>
+              <div class="actions">
+                <a href="detail.html" class="btn btn-ghost">Détails</a>
+                <button class="btn btn-icon" aria-label="Sauvegarder">
+                  <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/bookmark.svg" width="20" height="20" alt="" aria-hidden="true" />
+                </button>
+              </div>
+            </div>
+          </li>
+
+          <li class="manga-card">
+            <img src="https://placehold.co/600x400/151A33/FFFFFF?text=Visuel" alt="Visuel manga" />
+            <div class="card-body">
+              <h3>La Cité des Lueurs</h3>
+              <p class="meta">M. Sato | 2019 · En cours · 12+ tomes</p>
+              <p class="why">Un souffle d’aventure pour canaliser une énergie positive.</p>
+              <div class="tags">
+                <span class="tag">aventure</span>
+                <span class="tag">découverte</span>
+                <span class="tag">optimiste</span>
+              </div>
+              <div class="actions">
+                <a href="detail.html" class="btn btn-ghost">Détails</a>
+                <button class="btn btn-icon" aria-label="Sauvegarder">
+                  <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/bookmark.svg" width="20" height="20" alt="" aria-hidden="true" />
+                </button>
+              </div>
+            </div>
+          </li>
+
+          <li class="manga-card">
+            <img src="https://placehold.co/600x400/151A33/FFFFFF?text=Visuel" alt="Visuel manga" />
+            <div class="card-body">
+              <h3>Silence au Creux</h3>
+              <p class="meta">H. Ono | 2023 · One-shot</p>
+              <p class="why">Court et doux pour les journées fatiguées.</p>
+              <div class="tags">
+                <span class="tag">one-shot</span>
+                <span class="tag">émotion</span>
+                <span class="tag">slow-burn</span>
+              </div>
+              <div class="actions">
+                <a href="detail.html" class="btn btn-ghost">Détails</a>
+                <button class="btn btn-icon" aria-label="Sauvegarder">
+                  <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/bookmark.svg" width="20" height="20" alt="" aria-hidden="true" />
+                </button>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-top">
+      <nav aria-label="Liens de bas de page">
+        <a href="index.html">À propos</a>
+        <a href="index.html">FAQ</a>
+        <a href="index.html">Confidentialité</a>
+        <a href="index.html">Contact</a>
+      </nav>
+      <div class="socials" aria-label="Réseaux sociaux">
+        <a href="#" aria-label="GitHub">
+          <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/brand-github.svg" width="20" height="20" alt="" aria-hidden="true" />
+        </a>
+        <a href="#" aria-label="X">
+          <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/brand-x.svg" width="20" height="20" alt="" aria-hidden="true" />
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2025</span> MangaMood. Données et visuels fictifs, aucun contenu sous copyright.</p>
+    </div>
+  </footer>
+</body>
+</html>

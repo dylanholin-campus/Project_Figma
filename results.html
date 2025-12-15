@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MangaMood — Résultats</title>
+  <meta name="description" content="Tes recommandations de mangas selon ton humeur." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#0b1020" />
+</head>
+<body>
+  <header role="banner" class="site-header">
+    <nav class="top-nav" aria-label="Navigation principale">
+      <a class="brand" href="index.html" aria-label="MangaMood Accueil">
+        <span class="brand-mark">⌾</span><span class="brand-name">MangaMood</span>
+      </a>
+
+      <form class="search" role="search" aria-label="Recherche" action="results.html" method="get">
+        <label for="search-input" class="sr-only">Rechercher un manga</label>
+        <input id="search-input" name="q" type="search" placeholder="Rechercher un titre, un tag..." />
+        <button type="submit" aria-label="Rechercher">
+          <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/search.svg" width="20" height="20" alt="" aria-hidden="true" />
+        </button>
+      </form>
+
+      <ul class="nav-links">
+        <li><a href="explorer.html">Explorer</a></li>
+        <li><a href="favorites.html">Favoris</a></li>
+        <li><a href="account.html">Compte</a></li>
+      </ul>
+
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Basculer mode sombre">
+        <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/sun.svg" width="20" height="20" alt="" aria-hidden="true" />
+      </button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <section class="page results" aria-labelledby="results-title">
+      <header class="results-header">
+        <h2 id="results-title">Tes recommandations</h2>
+        <p class="results-context">Mood: <strong>Chill</strong> · Intensité 3/5 · Énergie neutre</p>
+
+        <div class="results-tools">
+          <button class="btn btn-outline" aria-controls="filters" aria-expanded="false" type="button">
+            <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/filter.svg" width="18" height="18" alt="" aria-hidden="true" />
+            Filtres
+          </button>
+
+          <label class="sort">
+            Tri
+            <select name="sort">
+              <option value="relevance">Pertinence</option>
+              <option value="popular">Popularité</option>
+              <option value="short">Court à lire</option>
+              <option value="finished">Terminé</option>
+            </select>
+          </label>
+        </div>
+      </header>
+
+      <aside id="filters" class="filters" aria-label="Filtres avancés" hidden>
+        <fieldset>
+          <legend>Genres</legend>
+          <div class="checkbox-grid">
+            <label><input type="checkbox" /> Romance</label>
+            <label><input type="checkbox" /> Action</label>
+            <label><input type="checkbox" /> Thriller</label>
+            <label><input type="checkbox" /> Slice of life</label>
+            <label><input type="checkbox" /> Horreur</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Longueur</legend>
+          <label><input type="radio" name="len" /> One-shot</label>
+          <label><input type="radio" name="len" /> 2–6 tomes</label>
+          <label><input type="radio" name="len" /> 7–20 tomes</label>
+          <label><input type="radio" name="len" /> 20+ tomes</label>
+        </fieldset>
+
+        <div class="filter-actions">
+          <button class="btn btn-ghost" type="button">Réinitialiser</button>
+          <button class="btn btn-primary" type="button">Appliquer</button>
+        </div>
+      </aside>
+
+      <ul class="results-list">
+        <li class="manga-card">
+          <img src="https://placehold.co/640x360/131831/FFFFFF?text=Manga" alt="Visuel manga" />
+          <div class="card-body">
+            <h3>Bleu Sarcelle au Crépuscule</h3>
+            <p class="meta">Y. Mina | 2022 · Terminé · 3 tomes</p>
+            <p class="why">Poétique et apaisant, idéal pour un moment chill sans lourdeur.</p>
+            <div class="indicators" aria-label="Indicateurs">
+              <span>Intensité 2/5</span>
+              <span>Énergie 2/5</span>
+              <span>Noirceur 1/5</span>
+            </div>
+            <div class="tags">
+              <span class="tag">poétique</span>
+              <span class="tag">calme</span>
+              <span class="tag">contemplatif</span>
+            </div>
+            <div class="actions">
+              <a href="detail.html" class="btn btn-ghost">Détails</a>
+              <button class="btn btn-icon" aria-label="Sauvegarder">
+                <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/bookmark.svg" width="18" height="18" alt="" aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+        </li>
+
+        <li class="manga-card">
+          <img src="https://placehold.co/640x360/131831/FFFFFF?text=Manga" alt="Visuel manga" />
+          <div class="card-body">
+            <h3>Rues de Verre</h3>
+            <p class="meta">K. Ogata | 2020 · En cours</p>
+            <p class="why">Urbain et lumineux, parfait quand tu veux garder une bonne vibe.</p>
+            <div class="indicators" aria-label="Indicateurs">
+              <span>Intensité 3/5</span>
+              <span>Énergie 3/5</span>
+              <span>Noirceur 2/5</span>
+            </div>
+            <div class="tags">
+              <span class="tag">urbain</span>
+              <span class="tag">optimiste</span>
+              <span class="tag">amitié</span>
+            </div>
+            <div class="actions">
+              <a href="detail.html" class="btn btn-ghost">Détails</a>
+              <button class="btn btn-icon" aria-label="Sauvegarder">
+                <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/bookmark.svg" width="18" height="18" alt="" aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="state state-empty" hidden>Aucun résultat, on relâche un filtre ?</div>
+      <div class="state state-loading" hidden role="status" aria-live="polite">Chargement…</div>
+      <div class="state state-error" hidden role="alert">Oups, une erreur est survenue.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-top">
+      <nav aria-label="Liens de bas de page">
+        <a href="index.html">À propos</a>
+        <a href="index.html">FAQ</a>
+        <a href="index.html">Confidentialité</a>
+        <a href="index.html">Contact</a>
+      </nav>
+      <div class="socials" aria-label="Réseaux sociaux">
+        <a href="#" aria-label="GitHub">
+          <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/brand-github.svg" width="20" height="20" alt="" aria-hidden="true" />
+        </a>
+        <a href="#" aria-label="X">
+          <img src="https://cdn.jsdelivr.net/npm/@tabler/icons@1.41.2/icons/brand-x.svg" width="20" height="20" alt="" aria-hidden="true" />
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2025</span> MangaMood. Données et visuels fictifs, aucun contenu sous copyright.</p>
+    </div>
+  </footer>
+</body>
+</html>
